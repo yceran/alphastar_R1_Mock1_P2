@@ -1,0 +1,640 @@
+trip_id,station,rider_type,minutes,fee
+T10324,Hill Top,member,11,3.10
+T10513,  Lake View ,casual,91,23.52
+T10140,River Park,member,-21,3.10
+T10358,Hill Top,casual,16,7.02
+T10568,Oak St,member,807,2.70
+T10277,Union Sq,casual,--,9.44
+T10330,River Park,member,0,2.40
+T10283,main plaza  ,casual,46,12.62
+T10141,Oak St,member,11,2.10
+T10443,Lake View,casual,10,5.20
+T10155,Hill Top,member,41,5.10
+T10574,Oak St,member,8,1.80
+T10558,  River Park ,casual,14,5.58
+T10053,Main Plaza,member,8,2.30
+T10539,River Park,member,9,2.40
+T10249,river park  ,member,36,5.10
+T10390,Maple Ave, CASUAL,19,6.68
+T10360,  Tech Campus ,casual,34,9.98
+T10115,Tech Campus,member,9,2.40
+T10580,Tech Campus,member,17,2.70
+T10235,OAK ST,member,19,2.90
+T10071,River Park,member,13,2.30
+T10154,Hill Top,member,7,1.70
+T10350,Union Sq,Member,27,4.20
+T10191,River Park,member,1,1.10
+T10232,Main Plaza,,34,9.98
+T10168,  Old Mill ,member,17,3.70
+T10259,Maple Ave,casual,48,
+T10586,Lake View,member,20,4.00
+T10478,Old Mill,casual,16,6.02
+T10098,Oak St,casual,30,10.10
+T10278,River Park,member,12,2.20
+T10242,MAIN PLAZA,casual,25,8.00
+T10585,Main Plaza,Member,26,3.60
+T10447,River Park,member,26,4.10
+T10327,Oak St,Casual,34,10.48
+T10272,Hill Top,casual,37,10.64
+T10200,Oak St,casual,12,5.14
+T10192,Oak St,casual,71,18.62
+T10384,UNION SQ,casual,12,5.64
+T10244,Old Mill,member,413,3.20
+T10541,  Main Plaza ,member,5,2.00
+T10544,lake view  ,member,5,2.00
+T10074,Union Sq,casual,32,9.54
+T10549,Main Plaza,casual,63,
+T10229,Lake View,member,52,6.70
+T10108,OAK ST,member,15,2.50
+T10142,Oak St,casual,22,8.34
+T10291,  River Park ,member,19,2.90
+T10003,Harbor Gate,Casual,11,4.92
+T10202,Old Mill,casual,17,6.24
+T10372,Maple Ave,member,54,6.40
+T10077,Lake View,casual,36,10.42
+T10193,Lake View,member,9,1.90
+T10565,TECH CAMPUS,member,42,5.20
+T10386,Union Sq,casual,39,
+T10239,Maple Ave,casual,8,
+T10480,Tech Campus,member,60,7.50
+T10070,Maple Ave,casual,341,19.78
+T10370,Tech Campus,casual,16,6.52
+T10209,  Lake View ,casual,47,12.84
+T10080,Old Mill,casual,33,10.26
+T10256,Oak St, MEMBER,7,1.70
+T10354,Lake View,member,32,5.20
+T10351,Tech Campus, MEMBER,32,4.20
+T10355,Oak St,member,8,2.80
+T10236,Lake View,casual,14,6.58
+T10323,Oak St,Member,37,5.70
+T10159,maple ave  ,casual,29,8.88
+T10508,Lake View,Member,26,4.60
+T10463,River Park,member,30,4.50
+T10403,  Lake View ,member,20,3.00
+T10273,UNION SQ,member,12,2.70
+T10146,River Park,member,1,1.10
+T10099,  Main Plaza ,casual,21,7.62
+T10573,Oak St,member,3,1.30
+T10361,Lake View,member,n/a,3.90
+T10454,River Park,member,11,2.10
+T10285,Lake View,,19,3.90
+T10252,River Park,casual,80,20.60
+T10350,Union Sq,Member,27,4.20
+T10382,Tech Campus,member,1,2.10
+T10506,Harbor Gate,Member,13,2.80
+T10376,River Park,casual,17,-6.74
+T10013,Main Plaza,,18,3.30
+T10383,Union Sq,Casual,21,8.12
+T10060,Old Mill,,33,9.76
+T10551,Oak St,casual,17,6.24
+T10552,Union Sq,Casual,20,6.90
+T10458,Maple Ave,member,8,1.80
+T10381,lake view  ,casual,42,12.24
+T10527,Lake View, MEMBER,46,6.10
+T10339,MAIN PLAZA,member,13,2.30
+T10003,Harbor Gate,Casual,11,4.92
+T10536,Main Plaza,member,24,3.40
+T10445,Union Sq,casual,17,6.74
+T10025,Lake View,member,11,2.10
+T10431,union sq  ,member,9,1.90
+T10408,Lake View,member,,2.20
+T10399,Main Plaza,casual,23,7.56
+T10320,  Union Sq ,casual,49,13.28
+T10052,  Union Sq ,casual,75,20.00
+T10017,Union Sq,member,n/a,3.00
+T10101,Main Plaza,member,2,1.20
+T10487,Union Sq,casual,676,5.04
+T10050,River Park, MEMBER,14,2.90
+T10221,Lake View,casual,6,3.82
+T10134,Hill Top,member,55,6.50
+T10482,  Tech Campus ,casual,27,9.44
+T10451,Union Sq,Member,37,4.70
+T10284,river park  ,member,31,4.60
+T10179,Main Plaza,Casual,16,6.02
+T10132,  Main Plaza ,member,25,4.00
+T10109,Union Sq, MEMBER,15,2.50
+T10046,Lake View,,18,6.46
+T10057,main plaza  ,member,33,5.30
+T10186,Oak St,member,9,2.90
+T10538,  Oak St ,member,17,3.70
+T10030,Old Mill,member, ,5.30
+T10110,Maple Ave,Member,31,4.60
+T10258,River Park,casual,29,9.38
+T10055,Main Plaza,member,37,4.70
+T10489,Oak St,Casual,5,3.60
+T10426,Tech Campus,member,5,1.50
+T10528,Oak St,casual,13,6.36
+T10501,Tech Campus,member,30,5.00
+T10022,Oak St,member,7,2.20
+T10102,  Main Plaza ,member,34,4.40
+T10235,OAK ST,member,19,2.90
+T10500,Main Plaza,member,21,
+T10404,Hill Top,casual,n/a,4.70
+T10051,Harbor Gate,,46,13.62
+T10228,Old Mill,member,15,
+T10492,oak st  ,member,22,3.20
+T10308,Tech Campus,member,0,3.00
+T10281,Tech Campus,member,25,4.50
+T10419,Oak St,member,8,2.80
+T10496,Union Sq,member,9,1.90
+T10409,Maple Ave,member,-9,2.90
+T10058,Lake View,member,,3.50
+T10333,TECH CAMPUS,casual,7,4.54
+T10414,Lake View,member,0,2.80
+T10064,Maple Ave,member,17,2.70
+T10097,  Old Mill ,member,68,7.80
+T10498,  Tech Campus ,casual,52,14.94
+T10577,harbor gate  ,member,31,4.60
+T10493,Union Sq, MEMBER,35,5.50
+T10023,Lake View,member,31,4.10
+T10248,Tech Campus,casual,30,9.60
+T10375,Lake View,member,7,2.20
+T10401,Union Sq,Member,13,2.30
+T10309,Union Sq,casual,16,6.02
+T10213,  Tech Campus ,member,18,2.80
+T10343,Union Sq,Member,17,2.70
+T10582,Harbor Gate,,19,2.90
+T10593,River Park,member,18,2.80
+T10002,Oak St,member,18,
+T10452,Oak St,Casual,8,5.26
+T10538,  Oak St ,member,17,3.70
+T10082,Oak St,member,9,2.90
+T10243,oak st  ,member,6,2.60
+T10588,  Old Mill ,member,4,1.40
+T10559,Oak St,casual,13,6.36
+T10217,  Tech Campus ,member,28,4.30
+T10038,tech campus  ,casual,64,17.08
+T10477,  Harbor Gate ,member,3,1.30
+T10240,Main Plaza,,11,4.92
+T10575,  Lake View ,casual,39,12.08
+T10010,union sq  ,casual,7,4.04
+T10063,Lake View,casual,58,15.76
+T10032,Oak St,member,4,1.90
+T10222,Harbor Gate,casual,29,8.88
+T10397,OAK ST,casual,31,9.32
+T10367,Union Sq,casual,18,
+T10328,Maple Ave,member,28,4.80
+T10025,Lake View,member,11,2.10
+T10543,Union Sq,member,--,4.20
+T10592,Oak St,member,24,3.40
+T10566,  Hill Top ,member,23,4.30
+T10289,RIVER PARK,member,5,1.50
+T10340,  River Park ,casual,7,4.04
+T10271,OAK ST,member,18,2.80
+T10378,Hill Top,casual,31,9.32
+T10261,Tech Campus,Member,23,3.80
+T10089,Oak St,,43,11.96
+T10065,Main Plaza,casual,n/a,16.04
+T10581,Main Plaza,casual,100,25.00
+T10596,  Main Plaza ,member,33,4.80
+T10305,HILL TOP,member,22,4.20
+T10304,Tech Campus, CASUAL,38,11.36
+T10560,Hill Top,member,n/a,2.10
+T10252,River Park,casual,80,20.60
+T10395,Tech Campus,,20,7.90
+T10187,Main Plaza,casual,6,3.82
+T10377,Main Plaza,Member,17,3.20
+T10396,Main Plaza,member, ,1.80
+T10040,harbor gate  ,casual,63,16.86
+T10505,Union Sq,member,7,1.70
+T10598,  Old Mill ,member,25,3.50
+T10335,Oak St,member,n/a,2.50
+T10172,Oak St,casual,9,-4.48
+T10292,River Park,casual,51,14.72
+T10204,Main Plaza,casual,41,11.52
+T10553,Union Sq,member,23,3.30
+T10280,Union Sq, MEMBER,46,5.60
+T10329,Old Mill,casual,17,6.24
+T10056,Union Sq,casual,2,3.94
+T10442,Main Plaza,member,21,
+T10071,River Park,member,13,2.30
+T10439,Main Plaza,member,8,
+T10245,Main Plaza,casual,5,3.60
+T10090,Oak St,member,27,4.20
+T10166,tech campus  ,casual,6,4.82
+T10300,river park  ,casual,35,10.70
+T10170,Oak St,casual,37,11.64
+T10054,Tech Campus,member,18,3.80
+T10416,River Park,member,0,4.30
+T10319,main plaza  ,casual,24,8.28
+T10357,Main Plaza,member,0,5.00
+T10066,  Tech Campus ,casual,18,7.46
+T10576,Main Plaza,casual,16,
+T10294,  Oak St ,member,19,3.90
+T10533,  Main Plaza ,member,14,2.40
+T10507,  Maple Ave ,member,21,4.10
+T10530,Oak St,member,26,3.60
+T10120,Lake View,member,29,3.90
+T10336,main plaza  ,member,19,3.90
+T10220,Lake View,member,15,2.50
+T10087,Oak St,,11,2.10
+T10214,Main Plaza,casual,n/a,11.96
+T10188,  River Park ,casual,7,4.04
+T10437,Union Sq,casual,17,6.74
+T10173,Tech Campus, CASUAL,9,5.48
+T10406,Tech Campus,member,,3.00
+T10515,Oak St,casual,55,
+T10510,  Lake View ,member,8,2.80
+T10545,Main Plaza,member,0,2.40
+T10466,Main Plaza,casual,2,
+T10118,  Tech Campus ,member,15,3.00
+T10119,River Park,member,41,5.10
+T10346,Oak St,casual,18,6.46
+T10423,Main Plaza, MEMBER,15,2.50
+T10453,River Park,,78,19.66
+T10262,OLD MILL,member,11,2.60
+T10138,Harbor Gate,member,24,3.90
+T10145,  River Park ,member,13,2.30
+T10148,River Park,member,51,6.60
+T10455,Main Plaza,member,13,
+T10297,Main Plaza, CASUAL,70,18.90
+T10162,Tech Campus,,21,4.10
+T10472,Union Sq,casual,9,5.48
+T10114,Union Sq,member,12,2.20
+T10158,TECH CAMPUS,casual,14,6.08
+T10150,Tech Campus, CASUAL,73,19.56
+T10321,Tech Campus,member,29,4.40
+T10519,Main Plaza, MEMBER,9,2.90
+T10411,Union Sq,member,17,3.70
+T10031,Harbor Gate,member,17,2.70
+T10472,Union Sq,casual,9,5.48
+T10020,Maple Ave,casual,24,
+T10113,Hill Top,casual,18,6.46
+T10392,River Park,casual,41,11.52
+T10000,Oak St,member,8,2.80
+T10270,River Park,Member,8,1.80
+T10318,Hill Top,member,2,2.20
+T10258,River Park,casual,29,9.38
+T10177,Lake View,casual,1,3.22
+T10534,lake view  ,casual,4,4.38
+T10425,Union Sq,Member,11,2.60
+T10358,Hill Top,casual,16,7.02
+T10004,LAKE VIEW,casual,18,7.46
+T10306,Tech Campus,casual,73,19.06
+T10080,Old Mill,casual,33,10.26
+T10026,River Park,member,20,3.00
+T10473,Lake View,member,48,5.80
+T10216,Lake View,member,,1.40
+T10433,Old Mill, CASUAL,59,15.48
+T10337,Harbor Gate,casual,n/a,15.98
+T10147,Union Sq,member,36,5.10
+T10014,Oak St,casual,51,14.72
+T10174,Old Mill, MEMBER,7,1.70
+T10086,Oak St,Casual,29,8.88
+T10165,Union Sq,Member,26,4.10
+T10556,River Park,member,11,3.10
+T10059,Oak St,casual,17,
+T10548,Harbor Gate,member,31,4.10
+T10164,maple ave  ,member,19,3.90
+T10316,UNION SQ,casual,65,16.80
+T10041,Tech Campus,member,3,
+T10365,Main Plaza, CASUAL,29,9.38
+T10079,Oak St,casual,13,5.86
+T10387,Union Sq,casual,98,25.06
+T10028,OAK ST,member,10,2.00
+T10313,Maple Ave,,26,8.22
+T10420,Lake View,casual,1,2.72
+T10471,Union Sq,member,13,2.80
+T10344,Oak St, MEMBER,7,1.70
+T10084,TECH CAMPUS,member,24,3.40
+T10062,Oak St,member,46,5.60
+T10546,TECH CAMPUS,member,13,3.30
+T10136,Oak St,casual,17,6.24
+T10111,Maple Ave,member,3,
+T10194,RIVER PARK,member,1,2.10
+T10422,HILL TOP,member,26,3.60
+T10043,Union Sq,casual,35,10.20
+T10417,Tech Campus,casual,16,6.02
+T10307,Hill Top,casual,29,
+T10293,MAPLE AVE,member,7,2.20
+T10129,Maple Ave, MEMBER,11,2.10
+T10570,River Park,member,15,3.00
+T10218,TECH CAMPUS,member,8,1.80
+T10096,  River Park ,casual,21,8.12
+T10124,Oak St,Member,13,2.80
+T10080,Old Mill,casual,33,10.26
+T10226,Main Plaza,Casual,21,7.12
+T10177,Lake View,casual,1,3.22
+T10385,Lake View,member,6,2.10
+T10111,Maple Ave,member,3,
+T10599,Old Mill,Casual,30,10.10
+T10103,Oak St,casual,43,12.46
+T10081,Main Plaza,member,6,2.10
+T10379,Oak St,member,43,6.30
+T10511,Lake View,member,32,4.20
+T10264,Main Plaza, MEMBER,23,3.30
+T10485,RIVER PARK,member,15,2.50
+T10227,River Park,member,,8.40
+T10301,Tech Campus,member,26,4.10
+T10275,Oak St,casual,29,8.88
+T10418,Oak St,member,2,1.20
+T10263,Lake View,member,38,
+T10563,Harbor Gate,casual,63,16.86
+T10199,  Union Sq ,casual,10,5.70
+T10253,Tech Campus,member,16,2.60
+T10171,Maple Ave,member,24,3.40
+T10237,  Lake View ,member,13,2.30
+T10556,River Park,member,11,3.10
+T10139,Main Plaza,member,26,4.10
+T10303,LAKE VIEW,member,10,2.50
+T10267,River Park,casual,7,4.04
+T10322,  Oak St ,casual,52,13.94
+T10571,Old Mill,member,3,1.30
+T10410,Union Sq,Casual,9,4.98
+T10212,Tech Campus,member,47,6.70
+T10198,  River Park ,casual,29,9.88
+T10468,Main Plaza,,5,3.60
+T10015,Lake View,casual,61,16.92
+T10163,OLD MILL,member,51,6.10
+T10540,Main Plaza,member,8,2.30
+T10446,Harbor Gate,casual,6,
+T10455,Main Plaza,member,13,
+T10342,Lake View,member,72,8.20
+T10037,HILL TOP,casual,65,17.80
+T10542,Tech Campus,Casual,19,7.18
+T10206,River Park,member,18,
+T10295,river park  ,casual,31,10.32
+T10491,Tech Campus,casual,44,12.18
+T10073,River Park,Casual,21,8.12
+T10430,tech campus  ,casual,35,11.20
+T10104,Tech Campus,casual,56,15.82
+T10371,main plaza  ,member,64,7.40
+T10016,Main Plaza,casual,7,5.04
+T10091,TECH CAMPUS,casual,13,5.36
+T10088,Maple Ave,Member,38,4.80
+T10459,  Tech Campus ,member,37,5.20
+T10205,HILL TOP,member,42,6.20
+T10102,  Main Plaza ,member,34,4.40
+T10238,Main Plaza,Casual,16,6.02
+T10407,OLD MILL,casual,42,12.74
+T10246,UNION SQ,member,15,3.50
+T10157,river park  ,casual,14,6.08
+T10326,Tech Campus,casual,0,15.48
+T10133,Harbor Gate,member,7,
+T10441,harbor gate  ,casual,54,14.38
+T10464,main plaza  ,member,18,2.80
+T10359,Main Plaza,member,31,4.60
+T10018,Union Sq,member,87,10.70
+T10121,Union Sq,casual, ,6.24
+T10149,Maple Ave,member,,2.20
+T10388,Tech Campus,,8,5.26
+T10274,Lake View,member,14,2.40
+T10299,Hill Top,casual,47,12.84
+T10564,  Oak St ,casual,23,7.56
+T10311,Maple Ave,casual,56,14.82
+T10449,OLD MILL,casual,36,10.42
+T10526,Oak St,member,8,1.80
+T10268,Union Sq,member,18,3.80
+T10034,lake view  ,member,29,3.90
+T10181,HILL TOP,casual,20,7.40
+T10184,  Oak St ,casual,23,8.56
+T10207,Tech Campus,casual,86,21.92
+T10394,Hill Top,member,30,4.00
+T10094,main plaza  ,member,13,2.80
+T10546,TECH CAMPUS,member,13,3.30
+T10465,Main Plaza,member,15,2.50
+T10353,Tech Campus,member,15,2.50
+T10380,Oak St,member,4,1.90
+T10122,River Park,casual, ,6.36
+T10369,Oak St,casual,94,24.18
+T10594,MAPLE AVE,casual,23,8.06
+T10364,Main Plaza, MEMBER,50,6.50
+T10078,Main Plaza,casual,70,17.90
+T10350,Union Sq,Member,27,4.20
+T10061,Harbor Gate,member,22,-4.20
+T10251,River Park,casual,45,12.40
+T10125,Oak St,member,15,2.50
+T10493,Union Sq, MEMBER,35,5.50
+T10490,Lake View,Member,42,5.20
+T10087,Oak St,,11,2.10
+T10347,MAIN PLAZA,casual,40,11.80
+T10523,Tech Campus,member,17,2.70
+T10578,River Park,Member,43,5.30
+T10429,Tech Campus,member,0,3.50
+T10589,main plaza  ,casual,17,7.24
+T10067,Tech Campus,member,21,
+T10024,Tech Campus,member,19,2.90
+T10509,Union Sq,casual,6,4.32
+T10105,Main Plaza,member,25,3.50
+T10077,Lake View,casual,36,10.42
+T10126,Tech Campus,member,13,2.30
+T10569,  Oak St ,casual,27,8.94
+T10334,Harbor Gate,member,32,4.70
+T10479,Oak St,casual,--,6.46
+T10178,Tech Campus,casual,15,6.80
+T10470,Maple Ave,member,2,1.20
+T10587,  Hill Top ,casual,59,15.48
+T10135,Hill Top,casual,38,10.86
+T10223,Tech Campus,member,4,-2.40
+T10422,HILL TOP,member,26,3.60
+T10590,Harbor Gate,casual,27,8.44
+T10531,River Park,member,11,3.10
+T10093,River Park,member,44,5.40
+T10363,River Park,member,32,5.20
+T10412,  Oak St ,casual,13,6.36
+T10069,Union Sq,casual,,4.26
+T10036,Maple Ave,casual,53,15.16
+T10296,Main Plaza,member,9,2.40
+T10160,Maple Ave,member,16,2.60
+T10362,Maple Ave,member,-4,1.90
+T10011,Tech Campus,Member,6,2.10
+T10144,MAPLE AVE,casual,37,10.64
+T10405,Tech Campus,Member,22,3.20
+T10532,Hill Top,member,11,-2.60
+T10484,Tech Campus,member,15,2.50
+T10127,Main Plaza,member,9,1.90
+T10450,Union Sq,member,4,2.40
+T10440,Main Plaza,member,15,3.00
+T10302,Main Plaza,member,29,4.40
+T10009,RIVER PARK,member,3,1.30
+T10479,Oak St,casual,--,6.46
+T10591,Oak St,Member,16,3.60
+T10176,lake view  ,casual,21,8.12
+T10231,Oak St,member,27,3.70
+T10210,Harbor Gate,member,32,4.20
+T10128,Main Plaza, MEMBER,7,2.20
+T10143,Oak St,member,10,2.50
+T10241,Oak St,casual,71,18.12
+T10007,Maple Ave,Member,65,7.50
+T10455,Main Plaza,member,13,
+T10298,OLD MILL,casual,9,5.48
+T10310,Maple Ave,member,27,3.70
+T10435,River Park,casual,21,7.12
+T10254,Old Mill,casual,,4.92
+T10428,  Oak St ,member,10,2.00
+T10547,Oak St,member,12,2.70
+T10518,River Park,casual,36,
+T10008,River Park,casual,93,
+T10156,Oak St,member,,3.60
+T10027,Old Mill, CASUAL,15,5.80
+T10436,  Oak St ,casual,20,6.90
+T10266,Hill Top,member,11,2.10
+T10314,River Park,member,7,2.70
+T10461,tech campus  ,member,6,2.60
+T10064,Maple Ave,member,17,2.70
+T10338,River Park,member,16,
+T10255,River Park,member,7,1.70
+T10467,MAIN PLAZA,member,13,2.30
+T10521,Main Plaza,casual,20,7.40
+T10504,MAIN PLAZA,casual,53,15.16
+T10153,Main Plaza,member,45,6.50
+T10048,  Maple Ave ,member,35,4.50
+T10208,Union Sq,member,15,3.50
+T10499,Hill Top,member,2,
+T10287,Union Sq,casual,47,12.84
+T10001,Union Sq, MEMBER,8,1.80
+T10427,Hill Top,member,35,5.50
+T10341,Tech Campus,casual,72,18.84
+T10269,River Park,member,42,6.20
+T10457,Old Mill,member,11,2.10
+T10265,  Main Plaza ,member,15,2.50
+T10572,Union Sq,casual,20,7.40
+T10514,Main Plaza,member,18,2.80
+T10517,River Park,member,,2.90
+T10368,HARBOR GATE,casual,15,5.80
+T10095,River Park,casual,39,11.08
+T10187,Main Plaza,casual,6,3.82
+T10352,Hill Top,Member,8,2.80
+T10042,Old Mill,casual,52,14.44
+T10361,Lake View,member,n/a,3.90
+T10503,Main Plaza,,51,13.72
+T10064,Maple Ave,member,17,2.70
+T10525,Maple Ave,casual,25,
+T10116,Main Plaza, MEMBER,23,3.30
+T10424,Maple Ave,member,37,5.70
+T10045,Main Plaza,casual,23,8.06
+T10161,Union Sq,casual,305,4.26
+T10479,Oak St,casual,--,6.46
+T10557,Hill Top,casual,89,22.08
+T10117,Oak St,casual,87,22.14
+T10288,Union Sq,member,10,
+T10077,Lake View,casual,36,10.42
+T10562,Old Mill,casual,14,5.58
+T10389,  Hill Top ,casual,77,19.44
+T10597,Main Plaza, MEMBER,22,3.70
+T10315,Maple Ave,member,17,3.20
+T10230,Old Mill,member,--,4.00
+T10520,Oak St,casual,19,7.18
+T10076,Union Sq,member,,2.30
+T10056,Union Sq,casual,2,3.94
+T10247,Hill Top,member,20,3.00
+T10476,  Old Mill ,member,9,2.40
+T10085,oak st  ,member,7,2.20
+T10469,Main Plaza, MEMBER,24,3.40
+T10225,LAKE VIEW,member,12,2.20
+T10331,Oak St,member,38,5.30
+T10233,Oak St,casual,17,
+T10475,Lake View,member,79,
+T10561,Tech Campus,member,22,3.20
+T10421,Main Plaza, MEMBER,14,2.90
+T10182,Tech Campus,casual,22,
+T10332,  Union Sq ,member,67,8.70
+T10438,river park  ,member,24,4.40
+T10049,Tech Campus,member,31,4.60
+T10005,Harbor Gate,casual,3,3.16
+T10529,Oak St,casual,398,4.26
+T10234,  Main Plaza ,casual,7,4.04
+T10486,Main Plaza, CASUAL,20,6.90
+T10567,River Park,casual,25,8.50
+T10497,River Park,member,13,3.30
+T10106,Oak St,casual,60,16.70
+T10443,Lake View,casual,10,5.20
+T10488,Harbor Gate,member,8,1.80
+T10012,Union Sq,member,n/a,1.50
+T10190,MAIN PLAZA,member,10,3.00
+T10282,Union Sq,member,21,
+T10029,Tech Campus,,61,8.10
+T10169,LAKE VIEW,casual,12,5.14
+T10180,Tech Campus,member,37,5.70
+T10100,River Park,member,24,3.90
+T10197,Hill Top,member,29,4.40
+T10495,Lake View,member,15,2.50
+T10036,Maple Ave,casual,53,15.16
+T10373,River Park,member,13,2.30
+T10460,Main Plaza,member,9,1.90
+T10413,MAIN PLAZA,casual,17,6.74
+T10131,River Park,member,62,7.20
+T10039,  Hill Top ,member,7,1.70
+T10434,Main Plaza,member,44,5.90
+T10215,Oak St,member,1,
+T10555,MAPLE AVE,member,4,2.40
+T10474,Tech Campus,casual,41,11.52
+T10456,Maple Ave,member,4,1.40
+T10260,Hill Top,,18,6.46
+T10035,Oak St,casual,3,-3.16
+T10309,Union Sq,casual,16,6.02
+T10276,Oak St,member,7,2.20
+T10393,Maple Ave,member,17,3.20
+T10107,Tech Campus,,11,4.92
+T10595,river park  ,member,17,3.20
+T10524,Harbor Gate,casual,4,3.38
+T10047,Union Sq,,39,11.08
+T10203,Union Sq,member,48,5.80
+T10021,Union Sq,casual,10,5.20
+T10402,Tech Campus, CASUAL,22,7.34
+T10083,Main Plaza,member,--,6.00
+T10130,hill top  ,member,34,5.40
+T10415,Union Sq,Casual,5,3.60
+T10286,  Harbor Gate ,member,21,3.10
+T10123,hill top  ,member,11,2.60
+T10033,Lake View,casual,1,2.72
+T10516,main plaza  ,casual,8,5.26
+T10019,Main Plaza,member,312,2.30
+T10432,Main Plaza, MEMBER,21,3.10
+T10219,Lake View,member,25,
+T10562,Old Mill,casual,14,5.58
+T10481,MAIN PLAZA,member,28,4.30
+T10356,Union Sq,Member,27,4.70
+T10224,MAPLE AVE,member,5,1.50
+T10092,River Park,member,2,1.20
+T10151,Main Plaza,casual,15,5.80
+T10030,Old Mill,member, ,5.30
+T10317,River Park,member,4,2.40
+T10448,Union Sq,member,11,
+T10522,  Oak St ,member,7,2.70
+T10279,Hill Top,member,13,3.30
+T10583,Union Sq,member,9,1.90
+T10349,Main Plaza,casual,69,17.68
+T10374,Oak St, CASUAL,4,3.38
+T10400,Main Plaza,member,20,3.00
+T10257,Hill Top,,24,4.40
+T10072,Tech Campus,casual,41,11.52
+T10195,Oak St,casual,-28,9.16
+T10483,Tech Campus,Casual,6,3.82
+T10137,River Park,member,16,2.60
+T10494,MAIN PLAZA,casual,24,8.78
+T10550,old mill  ,casual,22,8.34
+T10462,Maple Ave,casual,57,15.04
+T10201,Tech Campus,member,11,2.60
+T10312,Old Mill, CASUAL,30,9.10
+T10290,Hill Top,member,14,2.40
+T10189,  Harbor Gate ,member,18,2.80
+T10112,Lake View, MEMBER,39,4.90
+T10183,Old Mill,casual,55,15.60
+T10152,  River Park ,member,26,3.60
+T10325,Hill Top,Member,3,1.30
+T10044,  Union Sq ,member,24,3.90
+T10444,Main Plaza,Casual,41,11.52
+T10006,Union Sq,casual,65,16.80
+T10250,Union Sq, MEMBER,21,3.60
+T10075,Hill Top,Casual,17,7.24
+T10512,Tech Campus,member,19,3.90
+T10391,LAKE VIEW,member,42,6.20
+T10432,Main Plaza, MEMBER,21,3.10
+T10068,tech campus  ,member,22,3.20
+T10167,  Tech Campus ,member,34,4.90
+T10554,tech campus  ,casual,37,10.64
+T10366,Union Sq,member,27,3.70
+T10345,River Park,member,19,3.40
+T10584,Lake View,casual,--,7.34
+T10535,River Park,Member,38,4.80
+T10398,Oak St,member,27,3.70
+T10185,River Park,casual,-21,7.62
+T10348,River Park,member,5,2.00
+T10253,Tech Campus,member,16,2.60
+T10211,Harbor Gate,casual,11,5.92
+T10579,Old Mill,member,56,
+T10502,Maple Ave,Member,20,3.00
+T10537,Tech Campus,member,23,3.30
+T10196,Lake View,member,6,2.10
+T10175,Maple Ave,member,10,2.00
